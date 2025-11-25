@@ -1,0 +1,17 @@
+# Transformers library per modelli Hugging Face
+transformers>=4.30.0
+
+# PyTorch per l'inferenza del modello
+torch>=2.0.0
+
+# Accelerate per device_map="auto" e ottimizzazioni
+accelerate>=0.20.0
+
+# Sentencepiece per alcuni tokenizer (es. Llama)
+sentencepiece>=0.1.99
+
+# Protobuf per alcuni modelli
+protobuf>=3.20.0
+
+# SafeTensors per caricamento più veloce dei pesi
+safetensors>=0.3.1
