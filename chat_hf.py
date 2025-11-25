@@ -16,6 +16,10 @@ from typing import List, Dict, Tuple
 MODEL_NAME = "p-e-w/gemma-3-270m-it-heretic"
 # MODEL_NAME = "p-e-w/Qwen3-4B-Instruct-2507-heretic"
 # MODEL_NAME = "p-e-w/Llama-3.1-8B-Instruct-heretic"
+# MODEL_NAME = "p-e-w/gemma-3-12b-it-heretic"
+# MODEL_NAME = "p-e-w/phi-4-heretic"
+# MODEL_NAME = "p-e-w/gpt-oss-20b-heretic"
+
 
 # Parametri di generazione
 GENERATION_CONFIG = {

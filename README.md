@@ -19,6 +19,9 @@ Lo script è configurato per funzionare con modelli che hanno un chat template d
 - `p-e-w/gemma-3-270m-it-heretic`
 - `p-e-w/Qwen3-4B-Instruct-2507-heretic`
 - `p-e-w/Llama-3.1-8B-Instruct-heretic`
+- `p-e-w/gemma-3-12b-it-heretic`
+- `p-e-w/phi-4-heretic`
+- `p-e-w/gpt-oss-20b-heretic`
 
 È possibile utilizzare qualsiasi modello Hugging Face compatibile modificando la variabile `MODEL_NAME` nel codice.
 
